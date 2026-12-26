@@ -1,0 +1,42 @@
+/* Studio 2.9 */
+.xbar,.xInline,.xToolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.xInline{justify-content:space-between}
+.xbar{padding:10px 0 0;margin-top:12px;border-top:1px solid var(--border)}
+.xbar>strong{color:var(--cyan);font-size:13px;margin-right:4px}
+.xToolbar{margin:8px 0}
+.xToolbar .librarySearch{max-width:580px}
+.xToolbar select,.xbar select{width:auto;min-width:100px}
+.xToolbar input:not([type=checkbox]){min-width:100px}
+.xbar label,.xInline label,.xPick{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.xPick{color:var(--muted);font-size:12px;font-weight:600;min-height:26px;margin:0}
+.xPick>input,.xbar input,.xVod input,#xBatch input[type=checkbox]{accent-color:#5ac9ff;width:17px;height:17px;margin:0;cursor:pointer}
+#streamersGrid .st-card:has(.xPick input:checked){box-shadow:inset 0 0 0 1.5px var(--cyan);background:color-mix(in srgb,var(--cyan) 9%,var(--card-bg,#121625))}
+#streamersGrid .st-card:has(.xPick input:checked) .xPick{color:var(--cyan)}
+.xEmpty{padding:22px;border-radius:14px;border:1px dashed var(--border);text-align:center;grid-column:1/-1;color:var(--muted)}
+#xBatch .modal{max-width:900px;width:min(94vw,900px);max-height:92dvh;display:flex;flex-direction:column;overflow:hidden}
+#xBatch .modal-body{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain}
+.xSection{padding:16px;border:1px solid var(--border);border-radius:16px;margin-bottom:12px;background:color-mix(in srgb,var(--cyan,#91d7ff) 3%,transparent)}
+.xSection h3{margin:0 0 10px;font-size:15px;letter-spacing:-.3px}
+.xSection small,#xErrors,#xTarget,.xHelp{color:var(--muted);font-size:12px;line-height:1.55}
+.xSection small{display:block}
+#xTarget{max-height:45px;overflow:auto;margin-top:8px}
+#xErrors{white-space:pre-line;overflow:auto;max-height:75px}
+#xStatus{font-size:13px;color:var(--cyan);margin:7px 0}
+#xRows{max-height:27vh;overflow:auto;scrollbar-gutter:stable;margin-top:8px}
+.xVod{display:flex;align-items:center;gap:12px;padding:10px;margin:0;cursor:pointer;border-top:1px solid var(--border)}
+.xVod input{flex-shrink:0}
+.xVod:hover{background:#6688d412}
+.xVod strong{font-size:13px;overflow-wrap:anywhere;line-height:1.4;color:var(--text);font-weight:550}
+.xVod:has(input:disabled){opacity:.6}
+.xFields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;margin:10px 0}
+.xFields label{display:flex;flex-direction:column;gap:6px;min-width:0;margin:0}
+.xFields select,.xFields input,.xSection textarea{width:100%;min-width:0}
+#xBatch .xActions{border-top:1px solid var(--border);padding:13px 20px;flex-shrink:0}
+.xActions .btn,.xToolbar .btn{min-height:36px}
+#xBatch [hidden]{display:none!important}
+#xBatch .xHelp{flex:1 1 270px}
+#xBatch .xSection label:has(>input[type=checkbox]){display:inline-flex;align-items:center;gap:7px;margin:4px 8px 4px 0}
+#xLatest{background:linear-gradient(105deg,#7be3d3,#89caff);color:#081825;border:0;padding:9px 16px}
+#xLatest:hover{filter:brightness(1.09)}
+@media(max-width:620px){.xbar .btn{flex-grow:1}.xbar>strong{width:100%}.xToolbar .librarySearch{flex-basis:100%}#xBatch .xActions{padding:10px 14px}#xBatch .modal-body{padding:10px}#xBatch .xSection{padding:12px}.xFields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
