@@ -11,8 +11,8 @@
 
 <p>
   <a href="https://xikosikclip.cv/app"><img src="https://img.shields.io/badge/🌐_Открыть_веб--студию-xikosikclip.cv-9312ff?style=for-the-badge" alt="Открыть веб-студию" /></a>
-  <a href="https://github.com/artemkasosatel/Xikosik-Clipp/releases/download/v3.1.1/Xikosik-Clipp-3.1.1.zip"><img src="https://img.shields.io/badge/🖥️_Windows-Скачать_ZIP-18122b?style=for-the-badge&logo=windows&logoColor=c084fc" alt="Скачать Windows" /></a>
-  <a href="https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/Windows/XikosikClipp.apk"><img src="https://img.shields.io/badge/📱_Android-Скачать_APK-18122b?style=for-the-badge&logo=android&logoColor=4ade80" alt="Скачать Android APK" /></a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/🖥️_Windows-Скачать_ZIP-18122b?style=for-the-badge&logo=windows&logoColor=c084fc" alt="Скачать Windows" /></a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/XikosikClipp.apk"><img src="https://img.shields.io/badge/📱_Android-Скачать_APK-18122b?style=for-the-badge&logo=android&logoColor=4ade80" alt="Скачать Android APK" /></a>
 </p>
 
 <p>
@@ -26,12 +26,12 @@
 
 ## Новое в 3.1
 
-[Скачать для Windows](https://github.com/artemkasosatel/Xikosik-Clipp/releases/download/v3.1.1/Xikosik-Clipp-3.1.1.zip) · [Что изменилось и как начать](CHANGELOG.md)
+[Скачать для Windows](https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip) · [Что изменилось и как начать](CHANGELOG.md)
 
 - Найдите фразу, выделите отрезки на шкале, уберите лишнее и соберите горизонтальную подборку.
 - Настройте семь сигналов поиска и разрешите добор только при необходимости.
 - В Windows сравнивайте заставки серий, выбирайте озвучку и задавайте отдельные папки для исходников и готовых роликов.
-- Для первого запуска распакуйте архив целиком. В папке `main` откройте **Xikosik_Install_And_Run.bat**. Для установки из архива всего репозитория запустите **Установить.cmd**.
+- Для первого запуска распакуйте архив целиком. Откройте распакованную папку **Xikosik-Clipp-main** и запустите **Установить.cmd**.
 
 
 ---
@@ -56,7 +56,7 @@
     </td>
     <td width="50%">
       <h3>🚀 Автопостинг 24/7 и личный бот</h3>
-      <p>Мониторинг стримеров, очередь публикаций (<a href="Publisher/README.txt">Publisher</a>) и создание личного Telegram-бота прямо через <a href="https://t.me/AutoclipperFree_bot">@AutoclipperFree_bot</a>.</p>
+      <p>Мониторинг стримеров, очередь публикаций (<a href="Publisher-README.txt">Publisher</a>) и создание личного Telegram-бота прямо через <a href="https://t.me/AutoclipperFree_bot">@AutoclipperFree_bot</a>.</p>
     </td>
   </tr>
 </table>
@@ -68,9 +68,9 @@
 | Платформа | Как запустить |
 | --- | --- |
 | **🌐 Веб-студия** | Откройте **[xikosikclip.cv](https://xikosikclip.cv)** — монтаж идёт прямо в браузере, ничего устанавливать не нужно. |
-| **🖥️ Windows (v3.1.1)** | Скачайте **[архив Windows (ZIP)](https://github.com/artemkasosatel/Xikosik-Clipp/releases/download/v3.1.1/Xikosik-Clipp-3.1.1.zip)**, распакуйте его и запустите **`main/Xikosik_Install_And_Run.bat`**. |
-| **📱 Android (v3.10.11)** | Скачайте подписанный **[XikosikClipp.apk](https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/Windows/XikosikClipp.apk)** и войдите через Telegram или Email. |
-| **🤖 Автопубликация** | Готовый модуль в папке **[`Publisher/`](Publisher/)** ([архив ZIP](https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/Publisher/Xikosik-Publisher.zip) · [инструкция](Publisher/README.txt)). |
+| **🖥️ Windows (v3.1.1)** | Скачайте **[архив Windows (ZIP)](https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip)**, распакуйте его и запустите **`Установить.cmd`**. |
+| **📱 Android (v3.10.11)** | Скачайте подписанный **[XikosikClipp.apk](https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/XikosikClipp.apk)** и войдите через Telegram или Email. |
+| **🤖 Автопубликация** | Модуль **[publisher.py](publisher.py)** ([архив ZIP](https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/Xikosik-Publisher.zip) · [инструкция](Publisher-README.txt)). |
 
 ---
 

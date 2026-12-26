@@ -7,7 +7,7 @@ Windows 3.1.1 и Android 3.10.11
 - В окне входа упрощены действия. Кнопка выхода появляется после авторизации.
 - Для Windows исправлено подключение к серверу входа и обновление статуса Pro. После обновления полностью закройте приложение через значок в трее и запустите снова.
 
-[Открыть монтажную](https://xikosikclip.cv/app) · [Скачать Windows](https://github.com/artemkasosatel/Xikosik-Clipp/releases/download/v3.1.1/Xikosik-Clipp-3.1.1.zip)
+[Открыть монтажную](https://xikosikclip.cv/app) · [Скачать Windows](https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip)
 
 ## Попробуйте за минуту
 
