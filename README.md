@@ -7,7 +7,7 @@
 # ⚡ Autoclipper Xikosik
 
 **Автоматическая нарезка стримов и видео в клипы 9:16 и подборки 16:9 с помощью ИИ**  
-`Web-студия` · `Windows v3.1.1` · `Android APK v3.10.11` · `Telegram-бот`
+`Web-студия` · `Windows v3.1.2` · `Android APK v3.10.11` · `Telegram-бот`
 
 <p>
   <a href="https://xikosikclip.cv/app"><img src="https://img.shields.io/badge/🌐_Открыть_веб--студию-xikosikclip.cv-9312ff?style=for-the-badge" alt="Открыть веб-студию" /></a>
@@ -68,7 +68,7 @@
 | Платформа | Как запустить |
 | --- | --- |
 | **🌐 Веб-студия** | Откройте **[xikosikclip.cv](https://xikosikclip.cv)** — монтаж идёт прямо в браузере, ничего устанавливать не нужно. |
-| **🖥️ Windows (v3.1.1)** | Скачайте **[архив Windows (ZIP)](https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip)**, распакуйте его и запустите **`Установить.cmd`**. |
+| **🖥️ Windows (v3.1.2)** | Скачайте **[архив Windows (ZIP)](https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip)**, распакуйте его и запустите **`Установить.cmd`**. |
 | **📱 Android (v3.10.11)** | Скачайте подписанный **[XikosikClipp.apk](https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/XikosikClipp.apk)** и войдите через Telegram или Email. |
 | **🤖 Автопубликация** | Модуль **[publisher.py](publisher.py)** ([архив ZIP](https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/Xikosik-Publisher.zip) · [инструкция](Publisher-README.txt)). |
 
