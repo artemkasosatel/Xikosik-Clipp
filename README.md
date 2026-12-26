@@ -10,8 +10,8 @@
 `Web-студия` · `Windows v3.1.2` · `Android APK v3.10.11` · `Telegram-бот`
 
 <p>
-  <a href="https://xikosikclip.cv/app"><img src="https://img.shields.io/badge/🌐_Открыть_веб--студию-xikosikclip.cv-9312ff?style=for-the-badge" alt="Открыть веб-студию" /></a>
-  <a href="https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/🖥️_Windows-Скачать_ZIP-18122b?style=for-the-badge&logo=windows&logoColor=c084fc" alt="Скачать Windows" /></a>
+  <a href="https://xikosikclip.cv/app"><img src="https://img.shields.io/badge/🌐_Открыть_веб--студию-xikosikclip.cv-88bb21?style=for-the-badge" alt="Открыть веб-студию" /></a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clipp/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/🖥️_Windows-Скачать_ZIP-18122b?style=for-the-badge&logo=windows&logoColor=bcf753" alt="Скачать Windows" /></a>
   <a href="https://github.com/artemkasosatel/Xikosik-Clipp/raw/refs/heads/main/XikosikClipp.apk"><img src="https://img.shields.io/badge/📱_Android-Скачать_APK-18122b?style=for-the-badge&logo=android&logoColor=4ade80" alt="Скачать Android APK" /></a>
 </p>
 
@@ -23,6 +23,16 @@
 </p>
 
 </div>
+
+## Новое в веб-студии
+
+[Попробовать кадр 9:16 без входа](https://xikosikclip.cv/?utm_source=github&utm_medium=readme&utm_campaign=lime#demo) · [Открыть монтажную](https://xikosikclip.cv/app)
+
+Для записи без ярких пиков выберите **Автонарезка и запись эфира → Ровные серии**. Задайте длину и откройте файл. Например, из 65 секунд при шаге 30 получатся две части по 30 секунд и финальные 5 секунд.
+
+В **Монтаже фрагмента** можно настроить кадр, положение субтитров, баланс звука, битрейт и частоту от 24 до 60 кадров/с. Доступность 4K и скорость экспорта зависят от браузера и устройства. В разделе **Автопостинг** можно выгрузить план на 30 дней в календарь. Файл ICS служит для напоминаний.
+
+
 
 ## Новое в 3.1
 
